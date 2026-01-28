@@ -5,8 +5,8 @@ module tools.jackson.dataformat.xml
     requires org.codehaus.stax2; // stax2-api
 
     requires transitive com.fasterxml.jackson.annotation;
-    requires tools.jackson.core;
-    requires transitive tools.jackson.databind;
+    requires com.fasterxml.jackson.core;
+    requires transitive com.fasterxml.jackson.databind;
 
     exports tools.jackson.dataformat.xml;
     exports tools.jackson.dataformat.xml.annotation;
