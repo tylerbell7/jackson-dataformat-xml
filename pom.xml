@@ -27,6 +27,7 @@ alternative support for serializing POJOs as XML and deserializing XML as POJOs.
     <tag>HEAD</tag>
   </scm>
   <properties>
+        <maven.compiler.release>17</maven.compiler.release>
     <packageVersion.dir>tools/jackson/dataformat/xml</packageVersion.dir>
     <packageVersion.package>${project.groupId}.xml</packageVersion.package>
 
